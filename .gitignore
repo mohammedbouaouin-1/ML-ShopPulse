@@ -1,0 +1,20 @@
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Cache Python et Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Supports de cours (non inclus dans le depot)
+cours/
+
+# Doublons des donnees deja presentes dans 01_Donnees/
+solution/train.csv
+solution/test.csv
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
